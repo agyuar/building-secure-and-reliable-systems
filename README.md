@@ -1,5 +1,9 @@
 # Building Secure and Reliable Systems - a book by Google
 
+> 🇪🇸 **Spanish translation / Traducción al español:** this branch
+> (`traduccion-es`) contains the complete Spanish edition — see
+> [README_ES.md](README_ES.md).
+
 This repository contains the content of the book "Building Secure and Reliable
 Systems" by Heather Adkins, Betsy Beyer, Paul Blankinship, Piotr Lewandowski,
 Ana Oprea, and Adam Stubblefield.

@@ -1,103 +1,103 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="utf-8">
-  <title>Preface: Building Secure and Reliable Systems</title>
+  <title>Prólogo de texto: Construyendo sistemas seguros y fiables</title>
   <link rel="stylesheet" type="text/css" href="theme/html/html.css">
 </head>
 <body data-type="book">
 <section data-type="preface" id="preface" xmlns="http://www.w3.org/1999/xhtml">
-<h1>Preface</h1>
+<h1>Prefacio</h1>
 
-<p>Can a system ever truly be considered reliable if it isn’t fundamentally secure? Or can it be considered secure if it’s unreliable?</p>
+<p>¿Puede considerarse verdaderamente fiable un sistema si no es fundamentalmente seguro? ¿O puede considerarse seguro si no es fiable?</p>
 
-<p>Successfully designing, implementing, and maintaining systems requires a commitment to the full system lifecycle. This commitment is possible only when security and reliability are central elements in the architecture of systems. Yet both are often afterthoughts, considered only after an incident occurs, resulting in expensive and sometimes difficult improvements.</p>
+<p>Diseñar, implementar y mantener sistemas con éxito requiere un compromiso con todo el ciclo de vida del sistema. Ese compromiso solo es posible cuando la seguridad y la fiabilidad son elementos centrales en la arquitectura de los sistemas. Sin embargo, a menudo ambas son ideas tardías, que solo se consideran después de que ocurra un incidente, lo que da lugar a mejoras costosas y a veces difíciles.</p>
 
-<p><a contenteditable="false" data-primary="security by design" data-type="indexterm" id="pr01.html_ix1">&nbsp;</a><a href="https://www.owasp.org/index.php/Security_by_Design_Principles">Security by design</a> is increasingly important in a world where many products are connected to the internet, and where cloud technologies are becoming more prevalent. The more we come to rely on those systems, the more reliable they need to be; the more trust we place in their security, the more secure they need to be.</p>
+<p><a contenteditable="false" data-primary="security by design" data-type="indexterm" id="pr01.html_ix1">&nbsp;</a>La <a href="https://www.owasp.org/index.php/Security_by_Design_Principles">seguridad por diseño</a> (security by design) es cada vez más importante en un mundo donde muchos productos están conectados a internet y donde las tecnologías en la nube son cada vez más prevalentes. Cuanto más dependemos de esos sistemas, más fiables necesitan ser; cuanta más confianza depositamos en su seguridad, más seguros necesitan ser.</p>
 
 <aside data-type="sidebar" id="systems">
-<h5>Systems</h5>
+<h5>Sistemas</h5>
 
-<p><a contenteditable="false" data-primary="systems (generally)" data-secondary="in context of systems engineering" data-type="indexterm" id="pr01.html_ix2">&nbsp;</a>In this book we talk generally about <em>systems</em>, which is a conceptual way of thinking about the groups of components that cooperate to perform some function. In our context of systems engineering, these components typically include pieces of software running on the processors of various computers. They may also include the hardware itself, as well as the processes by which people design, implement, and maintain the systems. Reasoning about the behavior of systems can be difficult, since they’re prone to complex emergent behaviors.</p>
+<p><a contenteditable="false" data-primary="systems (generally)" data-secondary="in context of systems engineering" data-type="indexterm" id="pr01.html_ix2">&nbsp;</a>En este libro hablamos en general de <em>sistemas</em>, que es una forma conceptual de pensar en los grupos de componentes que cooperan para realizar alguna función. En nuestro contexto de ingeniería de sistemas, estos componentes suelen incluir piezas de software que se ejecutan en los procesadores de varios ordenadores. También pueden incluir el propio hardware, así como los procesos por los que las personas diseñan, implementan y mantienen los sistemas. Razonar sobre el comportamiento de los sistemas puede ser difícil, ya que son propensos a comportamientos emergentes complejos.</p>
 </aside>
 
 <section data-type="sect1" id="why_we_wrote_this_book">
-<h1>Why We Wrote This Book</h1>
+<h1>Por qué escribimos este libro</h1>
 
-<p>We wanted to write a book that focuses on integrating security and reliability directly into the software and system lifecycle, both to highlight technologies and practices that protect systems and keep them reliable, and to illustrate how those practices interact with each other. The aim of this book is to provide insights about system design, implementation, and maintenance from practitioners who specialize in security and reliability.</p>
+<p>Queríamos escribir un libro que se centrase en integrar la seguridad y la fiabilidad directamente en el ciclo de vida del software y de los sistemas, tanto para destacar las tecnologías y las prácticas que protegen los sistemas y los mantienen fiables, como para ilustrar cómo esas prácticas interactúan entre sí. El objetivo de este libro es aportar ideas sobre el diseño, la implementación y el mantenimiento de sistemas de parte de profesionales especializados en seguridad y fiabilidad.</p>
 
-<p>We’d like to explicitly acknowledge that some of the strategies this book recommends require infrastructure support that simply may not exist where you’re currently working. Where possible, we recommend approaches that can be tailored to organizations of any size. However, we felt that it was important to start a conversation about how we can all evolve and improve existing security and reliability practices, as all the members of our growing and skilled community of professionals can learn a lot from one another. We hope other organizations will also be eager to share their successes and war stories with the community. As ideas about security and reliability evolve, the industry can benefit from a diverse set of implementation examples. Security and reliability engineering are still rapidly evolving fields. We constantly find conditions and cases that cause us to revise (or in some cases, replace) previously firmly held beliefs.</p>
+<p>Queremos reconocer explícitamente que algunas de las estrategias que recomienda este libro requieren un soporte de infraestructura que quizá simplemente no exista donde trabajas actualmente. Donde sea posible, recomendamos enfoques que se pueden adaptar a organizaciones de cualquier tamaño. Sin embargo, nos pareció importante iniciar una conversación sobre cómo todos podemos evolucionar y mejorar las prácticas existentes de seguridad y fiabilidad, ya que todos los miembros de nuestra creciente y competente comunidad de profesionales pueden aprender mucho unos de otros. Esperamos que otras organizaciones también estén ansiosas de compartir con la comunidad sus éxitos y sus historias de batalla. A medida que evolucionan las ideas sobre seguridad y fiabilidad, la industria puede beneficiarse de un conjunto diverso de ejemplos de implementación. La ingeniería de seguridad y fiabilidad sigue siendo campos que evolucionan rápidamente. Constantemente encontramos condiciones y casos que nos llevan a revisar (o en algunos casos, a sustituir) creencias que antes teníamos por firmes.</p>
 </section>
 
 <section data-type="sect1" id="who_this_book_is_for">
-<h1>Who This Book Is For</h1>
+<h1>A quién va dirigido este libro</h1>
 
-<p>Because security and reliability are everyone’s responsibility, we’re targeting a broad audience: people who design, implement, and maintain systems. We’re challenging the dividing lines between the traditional professional roles of developers, architects, <a href="https://landing.google.com/sre/sre-book/chapters/introduction/">Site Reliability Engineers (SREs)</a>, systems administrators, and security engineers. While we’ll dive deeply into some subjects that might be more relevant to experienced engineers, we invite you—the reader—to try on different hats as you move through the chapters, imagining yourself in roles you (currently) don’t have and thinking about how you could improve your systems.</p>
+<p>Dado que la seguridad y la fiabilidad son responsabilidad de todos, apuntamos a un público amplio: personas que diseñan, implementan y mantienen sistemas. Cuestionamos las fronteras entre los roles profesionales tradicionales de desarrolladores, arquitectos, <a href="https://landing.google.com/sre/sre-book/chapters/introduction/">ingenieros de Site Reliability (SRE)</a>, administradores de sistemas e ingenieros de seguridad. Aunque entraremos en profundidad en algunos temas que pueden ser más relevantes para ingenieros con experiencia, te invitamos —tú, el lector— a probar distintos sombreros a medida que avances por los capítulos, imaginándote en roles que (por ahora) no tienes y pensando en cómo podrías mejorar tus sistemas.</p>
 
-<p>We argue that everyone should be thinking about the fundamentals of reliability and security from the very beginning of the development process, and integrating those principles early in the system lifecycle. This is a crucial concept that shapes this entire book. There are many lively active discussions in the industry about security engineers becoming more like software developers, and SREs and software developers becoming more like security engineers.<sup><a data-type="noteref" id="ch01fn1-marker" href="#ch01fn1">1</a></sup> We invite you to join in the conversation.</p>
+<p>Sostenemos que todo el mundo debería pensar en los fundamentos de la fiabilidad y la seguridad desde el mismísimo inicio del proceso de desarrollo, e integrar esos principios pronto en el ciclo de vida del sistema. Este es un concepto crucial que da forma a todo este libro. En la industria hay muchas conversaciones vivas y activas sobre los ingenieros de seguridad convirtiéndose en más parecidos a los desarrolladores de software, y a los SRE y desarrolladores de software convirtiéndose en más parecidos a los ingenieros de seguridad.<sup><a data-type="noteref" id="ch01fn1-marker" href="#ch01fn1">1</a></sup> Te invitamos a unirte a la conversación.</p>
 
-<p>When we say “you” in the book, we mean the reader, independent of a particular job or experience level. This book challenges the traditional expectations of engineering roles and aims to empower you to be responsible for security and reliability throughout the whole product lifecycle. You shouldn’t worry about using all of the practices described here in your specific circumstances. Instead, we encourage you to return to this book at different stages of your career or throughout the evolution of your <span class="keep-together">organization</span>, considering whether ideas that didn’t seem valuable at first might be newly meaningful.</p>
+<p>Cuando decimos «tú» en el libro, nos referimos al lector, con independencia de un puesto o nivel de experiencia concreto. Este libro cuestiona las expectativas tradicionales de los roles de ingeniería y pretende darte el poder de ser responsable de la seguridad y la fiabilidad durante todo el ciclo de vida del producto. No deberías preocuparte por usar todas las prácticas descritas aquí en tus circunstancias específicas. En cambio, te animamos a volver a este libro en distintas etapas de tu carrera o a lo largo de la evolución de tu <span class="keep-together">organización</span>, considerando si ideas que en un principio no parecían valiosas pueden adquirir ahora un nuevo sentido.</p>
 </section>
 
 <section data-type="sect1" id="a_note_about_culture">
-<h1>A Note About Culture</h1>
+<h1>Una nota sobre la cultura</h1>
 
-<p><a contenteditable="false" data-primary="culture" data-type="indexterm" id="pr01.html_ix3">&nbsp;</a>Building and adopting the widespread best practices we recommend in this book requires a culture that is supportive of such change. We feel it is essential that you address the culture of your organization in parallel with the technology choices you make to focus on both security and reliability, so that any adjustments you make are persistent and resilient. In our opinion, organizations that don’t embrace the importance of both security and reliability need to change—and revamping the culture of an organization in itself often demands an up-front investment.</p>
+<p><a contenteditable="false" data-primary="culture" data-type="indexterm" id="pr01.html_ix3">&nbsp;</a>Construir y adoptar las mejores prácticas generalizadas que recomendamos en este libro requiere una cultura que apoye ese cambio. Nos parece esencial que abordes la cultura de tu organización en paralelo con las decisiones tecnológicas que tomes para centrarte tanto en la seguridad como en la fiabilidad, de modo que los ajustes que hagas sean persistentes y resilientes. En nuestra opinión, las organizaciones que no abrazan la importancia tanto de la seguridad como de la fiabilidad necesitan cambiar, y remodelar la cultura de una organización en sí misma a menudo exige una inversión inicial.</p>
 
-<p>We’ve woven technical best practices throughout the book and we support them with data, but it’s not possible to include data-backed cultural best practices. While this book calls out approaches that we think others can adapt or generalize, every organization has a distinct and unique culture. We discuss how Google has tried to work within its culture, but this may not be directly applicable to your organization. Instead, we encourage you to extract your own practical applications from the high-level recommendations we’ve included in this book.</p>
+<p>Hemos entretejido las mejores prácticas técnicas a lo largo del libro y las respaldamos con datos, pero no es posible incluir mejores prácticas culturales respaldadas por datos. Aunque este libro señala enfoques que creemos que otros pueden adaptar o generalizar, cada organización tiene una cultura distintiva y única. Analizamos cómo Google ha intentado trabajar dentro de su cultura, pero esto puede no ser directamente aplicable a tu organización. En cambio, te animamos a extraer tus propias aplicaciones prácticas de las recomendaciones de alto nivel que hemos incluido en este libro.</p>
 </section>
 
 <section data-type="sect1" id="how_to_read_this_book">
-<h1>How to Read This Book</h1>
+<h1>Cómo leer este libro</h1>
 
-<p>While this book includes plenty of examples, it’s not a cookbook. It presents Google and industry stories, and shares what we’ve learned over the years. Everyone’s infrastructure is different, so you may need to significantly adapt some of the solutions we present, and some solutions may not apply to your organization at all. We try to present high-level principles and practical solutions that you can implement in a way that suits your unique environment.</p>
+<p>Aunque este libro incluye muchos ejemplos, no es un recetario. Presenta historias de Google y de la industria, y comparte lo que hemos aprendido a lo largo de los años. La infraestructura de cada uno es distinta, así que quizá necesites adaptar significativamente algunas de las soluciones que presentamos, y algunas soluciones pueden no aplicar a tu organización en absoluto. Intentamos presentar principios de alto nivel y soluciones prácticas que puedas implementar de una manera que se ajuste a tu entorno único.</p>
 
-<p>We recommend you start with <a data-type="xref" data-xrefstyle="select:labelnumber" href='ch01.html#the_intersection_of_security_and_reliab'>Chapter 1</a> and <a data-type="xref" data-xrefstyle="select:labelnumber" href='ch02.html#understanding_adversaries'>Chapter 2</a>, and then read the chapters that most interest you. Most chapters begin with a boxed preface or executive summary that outlines the following:</p>
+<p>Te recomendamos empezar por el <a data-type="xref" data-xrefstyle="select:labelnumber" href='ch01.html#the_intersection_of_security_and_reliab'>Capítulo 1</a> y el <a data-type="xref" data-xrefstyle="select:labelnumber" href='ch02.html#understanding_adversaries'>Capítulo 2</a>, y después leer los capítulos que más te interesen. La mayoría de los capítulos empiezan con un prefacio en caja o un resumen ejecutivo que esquematiza lo siguiente:</p>
 
 <ul>
 	<li>
-	<p>The problem statement</p>
+	<p>El planteamiento del problema</p>
 	</li>
 	<li>
-	<p>When in the software development lifecycle you should apply these principles and practices</p>
+	<p>En qué momento del ciclo de vida de desarrollo de software debes aplicar estos principios y prácticas</p>
 	</li>
 	<li>
-	<p>The intersections of and/or tradeoffs between reliability and security to consider</p>
+	<p>Las intersecciones y/o las compensaciones entre fiabilidad y seguridad que conviene considerar</p>
 	</li>
 </ul>
 
-<p>Within each chapter, topics are generally ordered from the most fundamental to the most sophisticated. We also call out deep dives and specialized subjects with an alligator icon.</p>
+<p>Dentro de cada capítulo, los temas suelen ordenarse de lo más fundamental a lo más sofisticado. También señalamos los profundos análisis y temas especializados con un icono de cocodrilo.</p>
 
 
-<p>This book recommends many tools or techniques considered to be good practice in the industry. Not every idea will be suitable for your particular use case, so you should evaluate the requirements of your project and design solutions adapted to your particular risk landscape.</p>
+<p>Este libro recomienda muchas herramientas o técnicas consideradas buenas prácticas en la industria. No todas las ideas serán adecuadas para tu caso de uso concreto, así que debes evaluar los requisitos de tu proyecto y diseñar soluciones adaptadas a tu panorama de riesgo particular.</p>
 
-<p>While this book aims to be self-contained, you will find references to <a href="https://landing.google.com/sre/sre-book/toc/index.html"><em>Site Reliability Engineering</em></a> and <a href="https://landing.google.com/sre/workbook/toc/"><em>The Site Reliability Workbook</em></a>, where experts from Google describe how reliability is fundamental to service design. Reading these books may give you a deeper understanding of certain concepts but is not a prerequisite.</p>
+<p>Aunque este libro pretende ser autocontenido, encontrarás referencias a <a href="https://landing.google.com/sre/sre-book/toc/index.html"><em>Site Reliability Engineering</em></a> y a <a href="https://landing.google.com/sre/workbook/toc/"><em>The Site Reliability Workbook</em></a>, donde expertos de Google describen cómo la fiabilidad es fundamental en el diseño de servicios. Leer estos libros puede darte una comprensión más profunda de ciertos conceptos, pero no es un prerrequisito.</p>
 
-<p>We hope you enjoy this book, and that some of the information in these pages can help you improve the reliability and security of your systems.</p>
+<p>Esperamos que disfrutes este libro y que parte de la información de estas páginas pueda ayudarte a mejorar la fiabilidad y la seguridad de tus sistemas.</p>
 </section>
 
 <section data-type="sect1" id="conventions_used_in_this_book">
-<h1>Conventions Used in This Book</h1>
+<h1>Convenciones utilizadas en este libro</h1>
 
-<p>The following typographical conventions are used in this book:</p>
+<p>En este libro se utilizan las siguientes convenciones tipográficas:</p>
 
 <dl>
-	<dt><em>Italic</em></dt>
-	<dd>Indicates new terms, URLs, email addresses, filenames, and file extensions.</dd>
-	<dt><code>Constant width</code></dt>
-	<dd>Used for program listings, as well as within paragraphs to refer to program elements such as variable or function names, databases, data types, environment variables, statements, and keywords.</dd>
-	<dt><code><strong>Constant width bold</strong></code></dt>
-	<dd>Shows commands or other text that should be typed literally by the user. Also used for emphasis within program listings.</dd>
-	<dt><code><em>Constant width italic</em></code></dt>
-	<dd>Shows text that should be replaced with user-supplied values or by values determined by context.</dd>
+	<dt><em>Cursiva</em></dt>
+	<dd>Indica términos nuevos, URL, direcciones de correo electrónico, nombres de ficheros y extensiones de fichero.</dd>
+	<dt><code>Ancho constante</code></dt>
+	<dd>Se usa para listados de programas, así como dentro de párrafos para referirse a elementos de programa como nombres de variables o funciones, bases de datos, tipos de datos, variables de entorno, sentencias y palabras clave.</dd>
+	<dt><code><strong>Ancho constante en negrita</strong></code></dt>
+	<dd>Muestra comandos u otros textos que el usuario debe teclear literalmente. También se usa para énfasis dentro de listados de programas.</dd>
+	<dt><code><em>Ancho constante en cursiva</em></code></dt>
+	<dd>Muestra textos que deben sustituirse por valores proporcionados por el usuario o por valores determinados por el contexto.</dd>
 </dl>
 
 <div data-type="note">
-<p>This element signifies a general note.</p>
+<p>Este elemento señala una nota general.</p>
 </div>
 
 <div data-type="note" class="dive">
-<p>This icon indicates a deep dive.</p>
+<p>Este icono indica un análisis en profundidad.</p>
 </div>
 
 </section>
@@ -106,152 +106,152 @@
 <h1>O'Reilly Online Learning</h1>
 
 <div class="ormenabled" data-type="note">
-<p>For more than 40 years, <a class="orm:hideurl" href="http://oreilly.com"><em class="hyperlink">O'Reilly Media</em></a> has provided technology and business training, knowledge, and insight to help companies succeed.</p>
+<p>Durante más de 40 años, <a class="orm:hideurl" href="http://oreilly.com"><em class="hyperlink">O'Reilly Media</em></a> ha proporcionado formación, conocimiento e ideas tecnológicas y de negocio para ayudar a las empresas a tener éxito.</p>
 </div>
 
-<p>Our unique network of experts and innovators share their knowledge and expertise through books, articles, conferences, and our online learning platform. O’Reilly’s online learning platform gives you on-demand access to live training courses, in-depth learning paths, interactive coding environments, and a vast collection of text and video from O'Reilly and 200+ other publishers. For more information, please visit <a class="orm:hideurl" href="https://www.oreilly.com"><em>https://oreilly.com</em></a>.</p>
+<p>Nuestra red única de expertos e innovadores comparte su conocimiento y experiencia a través de libros, artículos, conferencias y nuestra plataforma de aprendizaje en línea. La plataforma de aprendizaje en línea de O'Reilly te ofrece acceso a demanda a cursos de formación en directo, itinerarios de aprendizaje en profundidad, entornos interactivos de programación y una vasta colección de textos y vídeos de O'Reilly y de más de 200 otras editoriales. Para más información, visita <a class="orm:hideurl" href="https://www.oreilly.com"><em>https://oreilly.com</em></a>.</p>
 </section>
 
 <section data-type="sect1" id="_how_to_contact_us">
-<h1>How to Contact Us</h1>
+<h1>Cómo contactarnos</h1>
 
-<p>Please address comments and questions concerning this book to the publisher:</p>
+<p>Por favor, dirige tus comentarios y preguntas sobre este libro a la editorial:</p>
 
 <ul class="simplelist">
-	<li>O’Reilly Media, Inc.</li>
+	<li>O'Reilly Media, Inc.</li>
 	<li>1005 Gravenstein Highway North</li>
 	<li>Sebastopol, CA 95472</li>
-	<li>800-998-9938 (in the United States or Canada)</li>
-	<li>707-829-0515 (international or local)</li>
+	<li>800-998-9938 (en Estados Unidos o Canadá)</li>
+	<li>707-829-0515 (internacional o local)</li>
 	<li>707-829-0104 (fax)</li>
 </ul>
 
-<p>We have a web page for this book, where we list errata, examples, and any additional information. You can access this page at <a href="http://shop.oreilly.com/product/0636920297550.do"><em>http://shop.oreilly.com/product/0636920297550.do</em></a>.</p>
+<p>Tenemos una página web para este libro, donde listamos errata, ejemplos y cualquier información adicional. Puedes acceder a esta página en <a href="http://shop.oreilly.com/product/0636920297550.do"><em>http://shop.oreilly.com/product/0636920297550.do</em></a>.</p>
 
-<p>Email <a class="email" href="mailto:bookquestions@oreilly.com"><em>bookquestions@oreilly.com</em></a> to comment or ask technical questions about this book.</p>
+<p>Escribe a <a class="email" href="mailto:bookquestions@oreilly.com"><em>bookquestions@oreilly.com</em></a> para comentar o hacer preguntas técnicas sobre este libro.</p>
 
-<p>For more information about our books, courses, conferences, and news, see our website at <a href="https://www.oreilly.com"><em class="hyperlink">https://www.oreilly.com</em></a>.</p>
+<p>Para más información sobre nuestros libros, cursos, conferencias y novedades, visita nuestro sitio web en <a href="https://www.oreilly.com"><em class="hyperlink">https://www.oreilly.com</em></a>.</p>
 
-<p>Find us on Facebook: <a href="https://facebook.com/oreilly"><em class="hyperlink">https://facebook.com/oreilly</em></a></p>
+<p>Encuéntranos en Facebook: <a href="https://facebook.com/oreilly"><em class="hyperlink">https://facebook.com/oreilly</em></a></p>
 
-<p>Follow us on Twitter: <a href="https://twitter.com/oreillymedia"><em class="hyperlink">https://twitter.com/oreillymedia</em></a></p>
+<p>Síguenos en Twitter: <a href="https://twitter.com/oreillymedia"><em class="hyperlink">https://twitter.com/oreillymedia</em></a></p>
 
-<p>Watch us on YouTube: <a href="https://www.youtube.com/oreillymedia"><em class="hyperlink">https://www.youtube.com/oreillymedia</em></a></p>
+<p>Míranos en YouTube: <a href="https://www.youtube.com/oreillymedia"><em class="hyperlink">https://www.youtube.com/oreillymedia</em></a></p>
 </section>
 
 <section data-type="sect1" id="acknowledgments">
-<h1>Acknowledgments</h1>
+<h1>Agradecimientos</h1>
 
-<p>This book is the product of the enthusiastic and generous contributions of about 150 people, including authors, tech writers, chapter managers, and reviewers from engineering, legal, and marketing. The contributors span 18 time zones throughout the Americas, Europe, and Asia-Pacific, and more than 10 offices. We’d like to take a moment to thank everyone who isn’t already listed on a per-chapter basis.</p>
+<p>Este libro es el producto de las entusiastas y generosas contribuciones de unas 150 personas, incluidas autoras, redactores técnicos, gestores de capítulos y revisores de ingeniería, legal y márketing. Los colaboradores abarcan 18 zonas horarias en América, Europa y Asia-Pacífico, y más de 10 oficinas. Queremos aprovechar este momento para agradecer a todas las personas que no aparecen ya listadas capítulo por capítulo.</p>
 
-<p>As the leaders of Google Security and SRE, Gordon Chaffee, Royal Hansen, Ben Lutch, Sunil Potti, Dave Rensin, Benjamin Treynor Sloss, and Michael Wildpaner‎ were the executive sponsors within Google. Their belief in a project that focuses on integrating security and reliability directly into the software and system lifecycle was essential to making this book happen.</p>
+<p>Como líderes de Seguridad y SRE en Google, Gordon Chaffee, Royal Hansen, Ben Lutch, Sunil Potti, Dave Rensin, Benjamin Treynor Sloss y Michael Wildpaner‎ fueron los patrocinadores ejecutivos dentro de Google. Su confianza en un proyecto centrado en integrar la seguridad y la fiabilidad directamente en el ciclo de vida del software y de los sistemas fue esencial para hacer posible este libro.</p>
 
-<p>This book would never have come to be without the drive and dedication of Ana Oprea. She recognized the value a book like this could have, initiated the idea at Google, evangelized it to SRE and Security leaders, and organized the vast amount of work necessary to make it happen.</p>
+<p>Este libro nunca habría visto la luz sin el empuje y la dedicación de Ana Oprea. Reconoció el valor que podría tener un libro como este, inició la idea en Google, la evangelizó ante los líderes de SRE y de Seguridad, y organizó la enorme cantidad de trabajo necesaria para hacerla realidad.</p>
 
-<p>We’d like to recognize the people who contributed by providing thoughtful input, discussion, and review. In chapter order, they are:</p>
+<p>Queremos reconocer a las personas que contribuyeron aportando comentarios, discusiones y revisiones reflexivas. En orden de capítulos, son:</p>
 
 <ul>
 	<li>
-	<p><a data-type="xref" href='ch01.html#the_intersection_of_security_and_reliab'>Chapter 1</a>, <em>The Intersection of Security and Reliability</em>: Felipe Cabrera, Perry The Cynic, and Amanda Walker</p>
+	<p><a data-type="xref" href='ch01.html#the_intersection_of_security_and_reliab'>Capítulo 1</a>, <em>La intersección entre seguridad y fiabilidad</em>: Felipe Cabrera, Perry The Cynic y Amanda Walker</p>
 	</li>
 	<li>
-	<p><a data-type="xref" href='ch02.html#understanding_adversaries'>Chapter 2</a>, <em>Understanding Adversaries</em>: John Asante, Shane Huntley, and Mike Koivunen</p>
+	<p><a data-type="xref" href='ch02.html#understanding_adversaries'>Capítulo 2</a>, <em>Comprender a los adversarios</em>: John Asante, Shane Huntley y Mike Koivunen</p>
 	</li>
 	<li>
-	<p><a data-type="xref" href='ch03.html#case_study_safe_proxies'>Chapter 3</a>, <em>Case Study: Safe Proxies</em>: Amaya Booker, Michał Czapiński, Scott Dier, and Rainer Wolafka</p>
+	<p><a data-type="xref" href='ch03.html#case_study_safe_proxies'>Capítulo 3</a>, <em>Caso de estudio: proxies seguros</em>: Amaya Booker, Michał Czapiński, Scott Dier y Rainer Wolafka</p>
 	</li>
 	<li>
-	<p><a data-type="xref" href='ch04.html#design_tradeoffs'>Chapter 4</a>, <em>Design Tradeoffs</em>: Felipe Cabrera, Douglas Colish, Peter Duff, Cory Hardman, Ana Oprea, and Sergey Simakov</p>
+	<p><a data-type="xref" href='ch04.html#design_tradeoffs'>Capítulo 4</a>, <em>Compensaciones de diseño</em>: Felipe Cabrera, Douglas Colish, Peter Duff, Cory Hardman, Ana Oprea y Sergey Simakov</p>
 	</li>
 	<li>
-	<p><a data-type="xref" href='ch05.html#design_for_least_privilege'>Chapter 5</a>, <em>Design for Least Privilege</em>: Paul Guglielmino and Matthew Sachs‎</p>
+	<p><a data-type="xref" href='ch05.html#design_for_least_privilege'>Capítulo 5</a>, <em>Diseño para el mínimo privilegio</em>: Paul Guglielmino y Matthew Sachs‎</p>
 	</li>
 	<li>
-	<p><a data-type="xref" href='ch06.html#design_for_understandability'>Chapter 6</a>, <em>Design for Understandability</em>: Douglas Colish, Paul Guglielmino, Cory Hardman, Sergey Simakov, and Peter Valchev</p>
+	<p><a data-type="xref" href='ch06.html#design_for_understandability'>Capítulo 6</a>, <em>Diseño para la comprensibilidad</em>: Douglas Colish, Paul Guglielmino, Cory Hardman, Sergey Simakov y Peter Valchev</p>
 	</li>
 	<li>
-	<p><a data-type="xref" href='ch07.html#design_for_a_changing_landscape'>Chapter 7</a>, <em>Design for a Changing Landscape</em>: Adam Bacchus, Brandon Baker, Amanda Burridge, Greg Castle, Piotr Lewandowski, Mark Lodato, Dan Lorenc, Damian Menscher, Ankur Rathi, Daniel Rebolledo Samper, Michee Smith, <span class="keep-together">Sampath Srinivas</span>, Kevin Stadmeyer, and Amanda Walker</p>
+	<p><a data-type="xref" href='ch07.html#design_for_a_changing_landscape'>Capítulo 7</a>, <em>Diseño para un panorama cambiante</em>: Adam Bacchus, Brandon Baker, Amanda Burridge, Greg Castle, Piotr Lewandowski, Mark Lodato, Dan Lorenc, Damian Menscher, Ankur Rathi, Daniel Rebolledo Samper, Michee Smith, <span class="keep-together">Sampath Srinivas</span>, Kevin Stadmeyer y Amanda Walker</p>
 	</li>
 	<li>
-	<p><a data-type="xref" href='ch08.html#design_for_resilience'>Chapter 8</a>, <em>Design for Resilience</em>: Pierre Bourdon, Perry The Cynic, Jim Higgins, August Huber, Piotr Lewandowski, Ana Oprea, Adam Stubblefield, Seth Vargo, and Toby Weingartner</p>
+	<p><a data-type="xref" href='ch08.html#design_for_resilience'>Capítulo 8</a>, <em>Diseño para la resiliencia</em>: Pierre Bourdon, Perry The Cynic, Jim Higgins, August Huber, Piotr Lewandowski, Ana Oprea, Adam Stubblefield, Seth Vargo y Toby Weingartner</p>
 	</li>
 	<li>
-	<p><a data-type="xref" href='ch09.html#design_for_recovery'>Chapter 9</a>, <em>Design for Recovery</em>: Ana Oprea and JC van Winkel</p>
+	<p><a data-type="xref" href='ch09.html#design_for_recovery'>Capítulo 9</a>, <em>Diseño para la recuperación</em>: Ana Oprea y JC van Winkel</p>
 	</li>
 	<li>
-	<p><a data-type="xref" href='ch10.html#mitigating_denial_of_service_attacks'>Chapter 10</a>, <em>Mitigating Denial-of-Service Attacks</em>: Zoltan Egyed, Piotr Lewandowski, and Ana Oprea</p>
+	<p><a data-type="xref" href='ch10.html#mitigating_denial_of_service_attacks'>Capítulo 10</a>, <em>Mitigación de ataques de denegación de servicio</em>: Zoltan Egyed, Piotr Lewandowski y Ana Oprea</p>
 	</li>
 	<li>
-	<p><a data-type="xref" href='ch11.html#case_study_designingcomma_implementi'>Chapter 11</a>, <em>Case Study: Designing, Implementing, and Maintaining a Publicly Trusted CA</em>: Heather Adkins, Betsy Beyer, Ana Oprea, and Ryan Sleevi</p>
+	<p><a data-type="xref" href='ch11.html#case_study_designingcomma_implementi'>Capítulo 11</a>, <em>Caso de estudio: diseño, implementación y mantenimiento de una CA de confianza pública</em>: Heather Adkins, Betsy Beyer, Ana Oprea y Ryan Sleevi</p>
 	</li>
 	<li>
-	<p><a data-type="xref" href='ch12.html#writing_code'>Chapter 12</a>, <em>Writing Code</em>: Douglas Colish, Felix Gröbert, Christoph Kern, Max Luebbe, Sergey Simakov, and Peter Valchev</p>
+	<p><a data-type="xref" href='ch12.html#writing_code'>Capítulo 12</a>, <em>Escribir código</em>: Douglas Colish, Felix Gröbert, Christoph Kern, Max Luebbe, Sergey Simakov y Peter Valchev</p>
 	</li>
 	<li>
-	<p><a data-type="xref" href='ch13.html#onethree_testing_code'>Chapter 13</a>, <em>Testing Code</em>: Douglas Colish, Daniel Fabian, Adrien Kunysz, Sergey Simakov, and JC van Winkel‎</p>
+	<p><a data-type="xref" href='ch13.html#onethree_testing_code'>Capítulo 13</a>, <em>Probar código</em>: Douglas Colish, Daniel Fabian, Adrien Kunysz, Sergey Simakov y JC van Winkel‎</p>
 	</li>
 	<li>
-	<p><a data-type="xref" href='ch14.html#onefour_deploying_code'>Chapter 14</a>, <em>Deploying Code</em>: Brandon Baker, Max Luebbe, and Federico Scrinzi</p>
+	<p><a data-type="xref" href='ch14.html#onefour_deploying_code'>Capítulo 14</a>, <em>Desplegar código</em>: Brandon Baker, Max Luebbe y Federico Scrinzi</p>
 	</li>
 	<li>
-	<p><a data-type="xref" href='ch15.html#onefive_investigating_systems'>Chapter 15</a>, <em>Investigating Systems</em>: ‎Oliver Barrett‎, Pierre Bourdon, and Sandra Raicevic</p>
+	<p><a data-type="xref" href='ch15.html#onefive_investigating_systems'>Capítulo 15</a>, <em>Investigar sistemas</em>: ‎Oliver Barrett‎, Pierre Bourdon y Sandra Raicevic</p>
 	</li>
 	<li>
-	<p><a data-type="xref" href='ch16.html#onesix_disaster_planning'>Chapter 16</a>, <em>Disaster Planning</em>: Heather Adkins, John Asante, Tim Craig, and Max Luebbe</p>
+	<p><a data-type="xref" href='ch16.html#onesix_disaster_planning'>Capítulo 16</a>, <em>Planificación de desastres</em>: Heather Adkins, John Asante, Tim Craig y Max Luebbe</p>
 	</li>
 	<li>
-	<p><a data-type="xref" href='ch17.html#oneseven_crisis_management'>Chapter 17</a>, <em>Crisis Management</em>: Heather Adkins, Johan Berggren, John Lunney, James Nettesheim, Aaron Peterson, and Sara Smollet</p>
+	<p><a data-type="xref" href='ch17.html#oneseven_crisis_management'>Capítulo 17</a>, <em>Gestión de crisis</em>: Heather Adkins, Johan Berggren, John Lunney, James Nettesheim, Aaron Peterson y Sara Smollet</p>
 	</li>
 	<li>
-	<p><a data-type="xref" href='ch18.html#oneeight_recovery_and_aftermath'>Chapter 18</a>, <em>Recovery and Aftermath</em>: Johan Berggren, Matt Linton, Michael Sinno, and Sara Smollett</p>
+	<p><a data-type="xref" href='ch18.html#oneeight_recovery_and_aftermath'>Capítulo 18</a>, <em>Recuperación y secuelas</em>: Johan Berggren, Matt Linton, Michael Sinno y Sara Smollett</p>
 	</li>
 	<li>
-	<p><a data-type="xref" href='ch19.html#onenine_case_study_chrome_security_team'>Chapter 19</a>, <em>Case Study: Chrome Security Team</em>: Abhishek Arya, Will Harris, Chris Palmer, Carlos Pizano, Adrienne Porter Felt, and Justin Schuh</p>
+	<p><a data-type="xref" href='ch19.html#onenine_case_study_chrome_security_team'>Capítulo 19</a>, <em>Caso de estudio: el equipo de seguridad de Chrome</em>: Abhishek Arya, Will Harris, Chris Palmer, Carlos Pizano, Adrienne Porter Felt y Justin Schuh</p>
 	</li>
 	<li>
-	<p><a data-type="xref" href='ch20.html#twozero_understanding_roles_and_respons'>Chapter 20</a>, <em>Understanding Roles and Responsibilities</em>: Angus Cameron, Daniel Fabian, Vera Haas, Royal Hansen, Jim Higgins, August Huber, Artur Janc, Michael Janosko, Mike Koivunen, Max Luebbe, Ana Oprea, Andrew Pollock, Laura Posey, Sara Smollett, Peter Valchev, and Eduardo Vela Nava</p>
+	<p><a data-type="xref" href='ch20.html#twozero_understanding_roles_and_respons'>Capítulo 20</a>, <em>Comprender roles y responsabilidades</em>: Angus Cameron, Daniel Fabian, Vera Haas, Royal Hansen, Jim Higgins, August Huber, Artur Janc, Michael Janosko, Mike Koivunen, Max Luebbe, Ana Oprea, Andrew Pollock, Laura Posey, Sara Smollett, Peter Valchev y Eduardo Vela Nava</p>
 	</li>
 	<li>
-	<p><a data-type="xref" href='ch21.html#twoone_building_a_culture_of_security_a'>Chapter 21</a>, <em>Building a Culture of Security and Reliability</em>: David Challoner, Artur Janc, Christoph Kern, Mike Koivunen, Kostya Serebryany, and Dave Weinstein</p>
+	<p><a data-type="xref" href='ch21.html#twoone_building_a_culture_of_security_a'>Capítulo 21</a>, <em>Construir una cultura de seguridad y fiabilidad</em>: David Challoner, Artur Janc, Christoph Kern, Mike Koivunen, Kostya Serebryany y Dave Weinstein</p>
 	</li>
 </ul>
 
-<p>We’d also like to especially thank Andrey Silin for his guidance throughout the book.</p>
+<p>También queremos agradecer especialmente a Andrey Silin su orientación a lo largo de todo el libro.</p>
 
-<p>The following reviewers provided valuable insight and feedback to guide us along the way: Heather Adkins, Kristin Berdan, Shaudy Danaye-Armstrong, Michelle Duffy, Jim Higgins, Rob Mann, Robert Morlino, Lee-Anne Mulholland, Dave O’Connor, Charles Proctor, Olivia Puerta, John Reese, Pankaj Rohatgi, Brittany Stagnaro, Adam Stubblefield, Todd Underwood, and Mia Vu. A special thanks to JC van Winkel for performing a book-level consistency review.</p>
+<p>Los siguientes revisores aportaron ideas y comentarios valiosos que nos guiaron durante el camino: Heather Adkins, Kristin Berdan, Shaudy Danaye-Armstrong, Michelle Duffy, Jim Higgins, Rob Mann, Robert Morlino, Lee-Anne Mulholland, Dave O'Connor, Charles Proctor, Olivia Puerta, John Reese, Pankaj Rohatgi, Brittany Stagnaro, Adam Stubblefield, Todd Underwood y Mia Vu. Un agradecimiento especial a JC van Winkel por realizar una revisión de consistencia a nivel de libro completo.</p>
 
-<p>We are also grateful to the following contributors, who supplied significant expertise or resources, or had some otherwise excellent effect on this work: Ava Katushka, Kent Kawahara, Kevin Mould, Jennifer Petoff, Tom Supple, Salim Virji‎, and <span class="keep-together">Merry Yen</span>.</p>
+<p>También estamos agradecidos a los siguientes colaboradores, que aportaron experiencia o recursos significativos, o tuvieron algún otro efecto excelente sobre esta obra: Ava Katushka, Kent Kawahara, Kevin Mould, Jennifer Petoff, Tom Supple, Salim Virji‎ y <span class="keep-together">Merry Yen</span>.</p>
 
-<p>External directional review from Eric Grosse helped us strike a good balance between novelty and practical advice. We very much appreciate his guidance, along with the thoughtful feedback we received from industry reviewers for the whole book: Blake Bisset, David N. Blank-Edelman, Jennifer Davis, and Kelly Shortridge. The in-depth reviews of the following people made each chapter better targeted to an external audience: Kurt Andersen, Andrea Barberio, Akhil Behl, Alex Blewitt, Chris Blow, Josh Branham, Angelo Failla, Tony Godfrey, Marco Guerri, Andrew Hoffman, Steve Huff, Jennifer Janesko, Andrew Kalat, Thomas A. Limoncelli, Allan Liska, John Looney, Niall Richard Murphy, Lukasz Siudut, Jennifer Stevens, Mark van Holsteijn, and Wietse <span class="keep-together">Venema</span>.</p>
+<p>La revisión externa de orientación de Eric Grosse nos ayudó a encontrar un buen equilibrio entre novedad y consejos prácticos. Agradecemos enormemente su guía, junto con los reflexivos comentarios que recibimos de revisores del sector para todo el libro: Blake Bisset, David N. Blank-Edelman, Jennifer Davis y Kelly Shortridge. Las revisiones en profundidad de las siguientes personas hicieron que cada capítulo estuviera mejor dirigido a una audiencia externa: Kurt Andersen, Andrea Barberio, Akhil Behl, Alex Blewitt, Chris Blow, Josh Branham, Angelo Failla, Tony Godfrey, Marco Guerri, Andrew Hoffman, Steve Huff, Jennifer Janesko, Andrew Kalat, Thomas A. Limoncelli, Allan Liska, John Looney, Niall Richard Murphy, Lukasz Siudut, Jennifer Stevens, Mark van Holsteijn y Wietse <span class="keep-together">Venema</span>.</p>
 
-<p>We would like to extend a special thanks to Shylaja Nukala and Paul Blankinship, who generously committed the time and skills of the SRE and security technical writing teams.</p>
+<p>Queremos extender un agradecimiento especial a Shylaja Nukala y Paul Blankinship, que comprometieron generosamente el tiempo y las habilidades de los equipos de redacción técnica de SRE y seguridad.</p>
 
-<p>Finally, we’d like to thank the following contributors who worked on content that doesn’t appear directly in this book: Heather Adkins, Amaya Booker, Pierre <span class="keep-together">Bourdon</span>, Alex Bramley, Angus Cameron, David Challoner, Douglas Colish, Scott Dier, Fanuel Greab, Felix Gröbert, Royal Hansen, Jim Higgins, August Huber, Kris Hunt, Artur Janc, Michael Janosko, Hunter King, Mike Koivunen, Susanne Landers, <span class="keep-together">Roxana</span> Loza, Max Luebbe, Thomas Maufer, Shylaja Nukala‎, Ana Oprea, Massimiliano Poletto, Andrew Pollock, Laura Posey, Sandra Raicevic, Fatima Rivera, Steven <span class="keep-together">Roddis</span>, Julie Saracino, David Seidman, Fermin Serna, Sergey Simakov, Sara Smollett, Johan Strumpfer, Peter Valchev, Cyrus Vesuna, Janet Vong, Jakub Warmuz, Andy Warner, and JC van Winkel.</p>
+<p>Por último, queremos agradecer a los siguientes colaboradores que trabajaron en contenido que no aparece directamente en este libro: Heather Adkins, Amaya Booker, Pierre <span class="keep-together">Bourdon</span>, Alex Bramley, Angus Cameron, David Challoner, Douglas Colish, Scott Dier, Fanuel Greab, Felix Gröbert, Royal Hansen, Jim Higgins, August Huber, Kris Hunt, Artur Janc, Michael Janosko, Hunter King, Mike Koivunen, Susanne Landers, <span class="keep-together">Roxana</span> Loza, Max Luebbe, Thomas Maufer, Shylaja Nukala‎, Ana Oprea, Massimiliano Poletto, Andrew Pollock, Laura Posey, Sandra Raicevic, Fatima Rivera, Steven <span class="keep-together">Roddis</span>, Julie Saracino, David Seidman, Fermin Serna, Sergey Simakov, Sara Smollett, Johan Strumpfer, Peter Valchev, Cyrus Vesuna, Janet Vong, Jakub Warmuz, Andy Warner y JC van Winkel.</p>
 
-<p>Thanks also to the O’Reilly Media team—Virginia Wilson, Kristen Brown, John Devins, Colleen Lobner, and Nikki McDonald—for their help and support in making this book a reality. Thanks to Rachel Head for a fantastic copyediting experience!</p>
+<p>Gracias también al equipo de O'Reilly Media —Virginia Wilson, Kristen Brown, John Devins, Colleen Lobner y Nikki McDonald— por su ayuda y apoyo para hacer realidad este libro. ¡Gracias a Rachel Head por una experiencia fantástica de corrección de estilo!</p>
 
-<p>Finally, the book’s core team would also like to personally thank the following people:</p>
+<p>Por último, el equipo central del libro también quiere agradecer personalmente a las siguientes personas:</p>
 
 <dl>
-	<dt>From Heather Adkins</dt>
-	<dd>I’m often asked how Google stays secure, and the shortest answer I can give is that the diverse qualities of its people are the linchpin in Google’s ability to defend itself. This book is reflective of that diversity, and I am sure that in my lifetime I shall discover no greater set of defenders of the internet than Googlers working together as a team. I personally owe an especially enormous debt of gratitude to Will, my wonderful husband (+42!!), to my Mom (Libby), Dad (Mike), and brother (Patrick), and to Apollo and Orion for inserting all those typos. Thank you to my team and colleagues at Google for tolerating my absences during the writing of this book and for your fortitude in the face of immense adversaries; to Eric Grosse, Bill Coughran, Urs Hölzle, Royal Hansen, Vitaly Gudanets, and Sergey Brin for their guidance, feedback, and the occasional raised eyebrow over the past 17+ years; and to my dear friends and colleagues (Merry, Max, Sam, Lee, Siobhan, Penny, Mark, Jess, Ben, Renee, Jak, Rich, James, Alex, Liam, Jane, Tomislav, and Natalie), especially r00t++, for your encouragement. Thank you, Dr. John Bernhardt, for teaching me so much; sorry I didn’t finish the degree!</dd>
-	<dt>From Betsy Beyer</dt>
-	<dd>To Grandmother, Elliott, Aunt E, and Joan, who inspire me every single day. Y'all are my heroes! Also, to Duzzie, Hammer, Kiki, Mini, and Salim, whose positivity and sanity checks have kept me sane!</dd>
-	<dt>From Paul Blankinship</dt>
-	<dd>First, I want to thank Erin and Miller, whose support I rely on, and Matt and Noah, who never stop making me laugh. I want to express my gratitude to my friends and colleagues at Google—especially my fellow technical writers, who wrestle with concepts and language, and who need to simultaneously be both experts <em>and</em> advocates for naive users. Immense appreciation goes to the other authors of this book—I admire and respect each of you, and it is a privilege to have my name associated with yours.</dd>
-	<dt>From Susanne Landers</dt>
-	<dd>To all the contributors to this book, I can’t say how honored I feel to have been part of this journey! I wouldn’t be where I am today without a few special folks: Tom for finding the right opportunity; Cyrill for teaching me everything I know today; Hannes, Michael, and Piotr for inviting me to join the most amazing team ever (Semper Tuti!). To you all who take me for coffee (you know who you are!), life would be incredibly boring without you. To Verbena, who probably shaped me more than any other human being ever could, and most importantly, to the love of my life for your unconditional support and our most amazing and wonderful children. I don’t know how I deserve you all, but I’ll do my very best.</dd>
-	<dt>From Piotr Lewandowski</dt>
-	<dd>To everyone who leaves the world a better place than how they found it. To my family for their unconditional love. To my partner for sharing her life with me, for better or worse. To my friends for the joy they bring into my life. To my <span class="keep-together">coworkers</span> for being easily the best part of my job. To my mentors for their ongoing trust; I wouldn’t be part of this book without their support.</dd>
-	<dt>From Ana Oprea</dt>
-	<dd>To the little one who will be born just as the book is going to print. Thank you to my husband, Fabian, who supported me and made it possible to work on this and many more things, while building a family. I’m grateful that my parents, Ica and Ion, have understanding that I am far away. This project is proof that there can be no progress without an open, constructive feedback loop. I was only able to lead the book based on the experience I’ve gained in the past years, which is thanks to my manager, Jan, and the whole developer infrastructure team, who trusted me to focus my work at the intersection of security, reliability, and development. Last but not least, I want to express my gratitude to the supportive community of BSides: Munich and MUC:SEC, which have been a formative place that I learn from continuously.</dd>
-	<dt>From Adam Stubblefield</dt>
-	<dd>Thanks to my wife, my family, and all my colleagues and mentors over the years.</dd>
+	<dt>De Heather Adkins</dt>
+	<dd>A menudo me preguntan cómo se mantiene Google a salvo, y la respuesta más corta que puedo dar es que las cualidades diversas de su gente son la clave de la capacidad de Google para defenderse. Este libro refleja esa diversidad, y estoy segura de que en mi vida no descubriré un conjunto mayor de defensores de internet que los googlers trabajando como equipo. Agradezco especialmente una deuda enorme de gratitud a Will, mi maravilloso marido (+42!!), a mi madre (Libby), a mi padre (Mike) y a mi hermano (Patrick), y a Apollo y Orion por meter todos esos errores tipográficos. Gracias a mi equipo y colegas de Google por tolerar mis ausencias durante la escritura de este libro y por su fortaleza frente a adversarios inmensos; a Eric Grosse, Bill Coughran, Urs Hölzle, Royal Hansen, Vitaly Gudanets y Sergey Brin por su orientación, sus comentarios y la ceja alzada ocasional a lo largo de estos 17+ años; y a mis queridos amigos y colegas (Merry, Max, Sam, Lee, Siobhan, Penny, Mark, Jess, Ben, Renee, Jak, Rich, James, Alex, Liam, Jane, Tomislav y Natalie), especialmente r00t++, por vuestro ánimo. Gracias, Dr. John Bernhardt, por enseñarme tanto; ¡perdón por no terminar la carrera!</dd>
+	<dt>De Betsy Beyer</dt>
+	<dd>A la abuela, Elliott, la tía E y Joan, que me inspiran cada día. ¡Ustedes son mis héroes! También, a Duzzie, Hammer, Kiki, Mini y Salim, ¡cuyo positivismo y verificaciones de cordura me han mantenido cuerda!</dd>
+	<dt>De Paul Blankinship</dt>
+	<dd>Primero, quiero agradecer a Erin y Miller, cuyo apoyo necesito, y a Matt y Noah, que nunca dejan de hacerme reír. Quiero expresar mi gratitud a mis amigos y colegas de Google, especialmente a mis compañeros redactores técnicos, que luchan con conceptos y lenguaje, y que necesitan ser a la vez expertos <em>y</em> defensores de los usuarios noveles. Un inmenso reconocimiento va para las demás autoras de este libro: admiro y respeto a cada una de vosotras, y es un privilegio tener mi nombre asociado al vuestro.</dd>
+	<dt>De Susanne Landers</dt>
+	<dd>A todas las personas que han contribuido a este libro, ¡no puedo expresar lo honrada que me siento de haber formado parte de este viaje! No estaría donde estoy hoy sin algunas personas especiales: Tom, por encontrar la oportunidad adecuada; Cyrill, por enseñarme todo lo que sé hoy; Hannes, Michael y Piotr, por invitarme a unirme al equipo más increíble de la historia (Semper Tuti!). A todas vosotras las que me invitáis a un café (¡ya sabéis quiénes sois!), la vida sería increíblemente aburrida sin vosotras. A Verbena, que probablemente me ha moldeado más que ninguna otra persona podría hacerlo, y, lo más importante, al amor de mi vida por su apoyo incondicional y por nuestros hijos más increíbles y maravillosos. No sé cómo os merezco a todos, pero haré mi mayor esfuerzo.</dd>
+	<dt>De Piotr Lewandowski</dt>
+	<dd>A todas las personas que dejan el mundo en un lugar mejor de como lo encontraron. A mi familia por su amor incondicional. A mi pareja por compartir su vida conmigo, en las buenas y en las malas. A mis amigos por la alegría que aportan a mi vida. A mis <span class="keep-together">compañeros de trabajo</span> por ser, con diferencia, la mejor parte de mi trabajo. A mis mentores por su confianza continua; sin su apoyo no habría formado parte de este libro.</dd>
+	<dt>De Ana Oprea</dt>
+	<dd>Al pequeño que va a nacer justo cuando el libro vaya a imprenta. Gracias a mi marido, Fabian, que me apoyó y hizo posible trabajar en esto y en muchas otras cosas, mientras construía una familia. Agradezco que mis padres, Ica e Ion, tengan en cuenta que estoy lejos. Este proyecto es prueba de que no puede haber progreso sin un ciclo de comentarios abierto y constructivo. Solo pude liderar el libro basándome en la experiencia que he ganado en los últimos años, lo que es gracias a mi jefa, Jan, y a todo el equipo de infraestructura de desarrollo, que confiaron en que centrara mi trabajo en la intersección entre seguridad, fiabilidad y desarrollo. Por último, pero no menos importante, quiero expresar mi gratitud a la comunidad receptiva de BSides: Munich y MUC:SEC, que han sido un lugar formativo del que aprendo continuamente.</dd>
+	<dt>De Adam Stubblefield</dt>
+	<dd>Gracias a mi mujer, a mi familia y a todos mis colegas y mentores a lo largo de los años.</dd>
 </dl>
 </section>
 </section>
 </body>
 </html>
 <div data-type="footnotes">
-<p data-type="footnote" id="ch01fn1"><sup><a href="#ch01fn1-marker">1</a></sup>See, for example, Dino Dai Zovi’s <a href="https://www.blackhat.com/us-19/briefings/schedule/index.html#every-security-team-is-a-software-team-now-17280">“Every Security Team Is a Software Team Now” talk</a> at Black Hat USA 2019, Open Security Summit’s <a href="https://open-security-summit.org/tracks/devsecops/">DevSecOps track</a>, and Dave Shackleford’s <a href="https://www.sans.org/reading-room/whitepapers/analyst/membership/36792">“A DevSecOps Playbook” SANS Analyst paper</a>.</p>
+<p data-type="footnote" id="ch01fn1"><sup><a href="#ch01fn1-marker">1</a></sup>Véase, por ejemplo, la charla <a href="https://www.blackhat.com/us-19/briefings/schedule/index.html#every-security-team-is-a-software-team-now-17280">«Every Security Team Is a Software Team Now»</a> de Dino Dai Zovi en Black Hat USA 2019, el <a href="https://open-security-summit.org/tracks/devsecops/">track de DevSecOps</a> de Open Security Summit y el artículo de análisis SANS <a href="https://www.sans.org/reading-room/whitepapers/analyst/membership/36792">«A DevSecOps Playbook»</a> de Dave Shackleford.</p>
 </div>
